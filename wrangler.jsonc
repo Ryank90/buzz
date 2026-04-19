@@ -1,0 +1,20 @@
+{
+  "compatibility_date": "2025-01-01",
+  "main": "src/index.ts",
+  "name": "buzz",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  // "triggers": {
+  //   "crons": ["0 0 * * *"]
+  // },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "buzz",
+      "database_id": "163fefc3-31bb-4186-94d8-e6df814c6714"
+    }
+  ],
+  "vars": {}
+}
